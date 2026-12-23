@@ -1,5 +1,9 @@
 # Awesome Free AI Deals（每日核验的 AI 免费额度与开发工具榜）
 
+![Verified](https://img.shields.io/badge/verified-2026--12--23-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-202-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
+
+Daily-verified free AI APIs, coding tools, student packs & zero-upload browser utilities from [saibodan.com](https://saibodan.com/).
+
 > 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-23`**
 > 当前在售/可用官方权益：**202 条**（国内 **58** 条 / 海外 **144** 条）
 > 完整检索、每日变化记录、历史存档与 RSS 订阅请访问：[**https://saibodan.com**](https://saibodan.com/) ｜ [**排行榜**](https://saibodan.com/rank/) ｜ [RSS](https://saibodan.com/feed.xml) ｜ [llms.txt](https://saibodan.com/llms.txt) ｜ [llms-full.txt](https://saibodan.com/llms-full.txt)
@@ -66,7 +70,7 @@
 | 7 | **Devin for Startups：获批送 1.5 万美元额度，充值再 1:1 配捐最高 5 万美元** | 需创业者资格 | [核验详情](https://saibodan.com/deals/devin-startups-65k-credits) · [官网](https://devin.ai/startups) |
 | 8 | **Base44 for Startups 创始人免费年度许可（Pro / Builder 二选一）** | 需创业者资格 | [核验详情](https://saibodan.com/deals/base44-startups-free-license) · [官网](https://base44.com/solutions/startups) |
 | 9 | **Zoom AI Launchpad：AI 初创最高领 15 万美元 Zoom AI Services 额度** | 需海外支付 | [核验详情](https://saibodan.com/deals/zoom-ai-launchpad-startup-credits) · [官网](https://zoom.ai/ai-launchpad) |
-| 10 | **豆包工作 教师专属会员：全国教师认证免费领 6 个月（累计价值超）** | 需中国实名 | [核验详情](https://saibodan.com/deals/doubao-work-teacher-6month-membership) · [官网](https://www.doubao.com/education) |
+| 10 | **豆包工作 教师专属会员：全国教师认证免费领 6 个月** | 需中国实名 | [核验详情](https://saibodan.com/deals/doubao-work-teacher-6month-membership) · [官网](https://www.doubao.com/education) |
 
 ## 多媒体生成榜精选（生图 / 视频 / 语音）
 
