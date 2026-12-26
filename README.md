@@ -43,18 +43,18 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 
 | 排名 | 项目 / 权益 | 标签 | 详情 |
 | :---: | :--- | :--- | :--- |
-| 1 | **DeepAI Code：免费桌面端 AI 编程助手（13 款模型不限量 + 每日 250 Theos）** | 旗舰 | [核验详情](https://saibodan.com/deals/deepai-code-free-agent) · [官网](https://deepai.org/chat/ai-code) |
-| 2 | **Today AI：注册领 3 亿 Tokens＋3 个月 Pro，基础版永久免费** | 免费 | [核验详情](https://saibodan.com/deals/today-ai-free-pro) · [官网](https://todayai.cn/) |
-| 3 | **TRAE 新用户注册送 1,000 积分，每月再送 500 积分** | 主流 | [核验详情](https://saibodan.com/deals/trae-cn-new-user-credits) · [官网](https://www.trae.cn/sem/) |
-| 4 | **扣子 Coze 个人免费版每日登录领 60 积分（2026-12-11 起更名 TRAE 轻量版）** | 主流 | [核验详情](https://saibodan.com/deals/coze-free-daily-credits) · [官网](https://docs.coze.cn/guides_20260119_coze_premium_upgraded) |
-| 5 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration) |
-| 6 | **阿里云秒悟（Meoo）新注册积分与每日登录积分** | 主流 | [核验详情](https://saibodan.com/deals/aliyun-meoo-free-credits) · [官网](https://www.aliyun.com/benefit/scene/meoo) |
-| 7 | **腾讯 WorkBuddy Code（CodeBuddy）体验版：每月 500 积分免费** | 免费 | [核验详情](https://saibodan.com/deals/codebuddy-free-tier) · [官网](http://www.codebuddy.cn/docs/ide/Account/pricing) |
-| 8 | **华为云码道 个人版每日签到领积分（50/100/150）** | 主流 | [核验详情](https://saibodan.com/deals/huawei-codearts-daily-checkin) · [官网](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) |
-| 9 | **PhanthyWork 注册送 3,000 积分** | 免费 | [核验详情](https://saibodan.com/deals/phanthy-work) · [官网](https://code.phanthy.com/work/activities) |
-| 10 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://www.aliyun.com/benefit/scene/qoder) |
-| 11 | **GitHub Copilot 免费档** | 主流 | [核验详情](https://saibodan.com/deals/github-copilot-free) · [官网](https://github.com/settings/copilot) |
-| 12 | **阿里云 千问办公 新注册积分与每日登录积分** | 免费 | [核验详情](https://saibodan.com/deals/aliyun-qwenwork-free-credits) · [官网](https://www.aliyun.com/benefit) |
+| 1 | **阿里云 千问办公 新注册积分与每日登录积分** | 免费 | [核验详情](https://saibodan.com/deals/aliyun-qwenwork-free-credits) · [官网](https://www.aliyun.com/benefit) |
+| 2 | **DeepAI Code：免费桌面端 AI 编程助手（13 款模型不限量 + 每日 250 Theos）** | 旗舰 | [核验详情](https://saibodan.com/deals/deepai-code-free-agent) · [官网](https://deepai.org/chat/ai-code) |
+| 3 | **Today AI：注册领 3 亿 Tokens＋3 个月 Pro，基础版永久免费** | 免费 | [核验详情](https://saibodan.com/deals/today-ai-free-pro) · [官网](https://todayai.cn/) |
+| 4 | **TRAE 新用户注册送 1,000 积分，每月再送 500 积分** | 主流 | [核验详情](https://saibodan.com/deals/trae-cn-new-user-credits) · [官网](https://www.trae.cn/sem/) |
+| 5 | **扣子 Coze 个人免费版每日登录领 60 积分（2026-12-11 起更名 TRAE 轻量版）** | 主流 | [核验详情](https://saibodan.com/deals/coze-free-daily-credits) · [官网](https://docs.coze.cn/guides_20260119_coze_premium_upgraded) |
+| 6 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration) |
+| 7 | **阿里云秒悟（Meoo）新注册积分与每日登录积分** | 主流 | [核验详情](https://saibodan.com/deals/aliyun-meoo-free-credits) · [官网](https://www.aliyun.com/benefit/scene/meoo) |
+| 8 | **腾讯 WorkBuddy Code（CodeBuddy）体验版：每月 500 积分免费** | 免费 | [核验详情](https://saibodan.com/deals/codebuddy-free-tier) · [官网](http://www.codebuddy.cn/docs/ide/Account/pricing) |
+| 9 | **华为云码道 个人版每日签到领积分（50/100/150）** | 主流 | [核验详情](https://saibodan.com/deals/huawei-codearts-daily-checkin) · [官网](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) |
+| 10 | **PhanthyWork 注册送 3,000 积分** | 免费 | [核验详情](https://saibodan.com/deals/phanthy-work) · [官网](https://code.phanthy.com/work/activities) |
+| 11 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://www.aliyun.com/benefit/scene/qoder) |
+| 12 | **GitHub Copilot 免费档** | 主流 | [核验详情](https://saibodan.com/deals/github-copilot-free) · [官网](https://github.com/settings/copilot) |
 
 ## 身份专享榜精选（学生 / 教师 / 开发者 / 初创）
 
