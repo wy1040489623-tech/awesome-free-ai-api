@@ -98,6 +98,7 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 
 ## 公开技术与排错教程
 
+- [**新手到高手 · 全站 0→高 进阶地图总台**](https://docs.saibodan.com/roadmap/) — 从 0 基础领免费 API、低门槛首购避坑、长期主力生产力到老客效率工具与自助排错，一页串起赛博鸡蛋全站四阶路线图、闭环流程与生态总览。
 - [**ChatGPT 新手指南**](https://docs.saibodan.com/gpt-basics/) — 从怎么打开、怎么注册到装对官方版，第一次接触先看这篇。
 - [**ChatGPT 与 Codex 常见登录、验证和地区报错排查指南**](https://docs.saibodan.com/chatgpt-codex-errors/) — 汇总 ChatGPT 网页版与 Codex CLI 常见的 8 类报错：打不开/地区受限、Cloudflare 人机验证循环、2FA 动态码无效与系统时钟偏差、邮箱验证收不到、设备上限及本地回调卡住排查。
 - [**Google 年付资料设置与续订管理｜黑五案例回顾**](https://docs.saibodan.com/google-black-friday/) — 以往期黑五为例，查看日区资料、绑卡与续订设置。
