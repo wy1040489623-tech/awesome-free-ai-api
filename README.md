@@ -1,11 +1,11 @@
 # Awesome Free AI Deals（每日核验的 AI 免费额度与开发工具榜）
 
-![Verified](https://img.shields.io/badge/verified-2026--12--25-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-200-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
+![Verified](https://img.shields.io/badge/verified-2026--12--26-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-201-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
 
 Daily-verified free AI APIs, coding tools, student packs & zero-upload browser utilities from [saibodan.com](https://saibodan.com/).
 
-> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-25`**
-> 当前在售/可用官方权益：**200 条**（国内 **56** 条 / 海外 **144** 条）
+> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-26`**
+> 当前在售/可用官方权益：**201 条**（国内 **56** 条 / 海外 **145** 条）
 > 完整检索、每日变化记录、历史存档与 RSS 订阅请访问：[**https://saibodan.com**](https://saibodan.com/) ｜ [**排行榜**](https://saibodan.com/rank/) ｜ [RSS](https://saibodan.com/feed.xml) ｜ [llms.txt](https://saibodan.com/llms.txt) ｜ [llms-full.txt](https://saibodan.com/llms-full.txt)
 
 ## 按场景速查（每日自动重算）
@@ -18,9 +18,9 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 - [**AI 编程接口配置一键生成器**](https://saibodan.com/config/) — 8 家常用预设，一键生成 Claude Code / Codex / Cursor / Zed 配置
 - [**离线 2FA 动态验证码工具**](https://saibodan.com/2fa/)（[English](https://saibodan.com/en/2fa/)）— 纯本地 RFC 6238 算码，密钥绝不上传
 
-## 今日重点（2026-12-25）
+## 今日重点（2026-12-26）
 
-- [**腾讯混元大模型 腾讯云 TokenHub 新用户免费 100 万 tokens（语言模型与多模态理解模型，1 年有效）**](https://saibodan.com/deals/tencent-hunyuan-free-tokens) — 语言/多模态理解各 100 万 tokens · [官方入口](https://cloud.tencent.com/product/hunyuan)
+- [**AMD Token Factory 共享模型 API 免费（不消耗 credits）**](https://saibodan.com/deals/amd-radeon-token-factory-free-models) — AMD Radeon Cloud 免费 Token Factory（仅中国站）官方模型目录 2026-12-25 更新：新增 ROCm-Handbook-27B（AMD ROCm 中文问答）与 Muse-Glimmer-1.5-30B（Meta 的 30B 模型，100 万 token 上下文、图像输入与工具、常思考）两款免费模型。Hy4.1-flash 取代 Hy4-flash（旧名仍可用）；共享模型 API 仍免费、不扣 credits，一把 rc- 开头 API Key 覆盖全部模型，每日额度按点数（pts）计、北京时间 0 点重置；d3 与 d3-flash 仅可用至 2026-12-31 16:00 UTC（北京时间 2027-01-01 00:00），之后同端点改用 Clef。 · [官方入口](https://developer.amd.com.cn/radeon/tokenfactory)
 
 ## 免费 API 榜精选（Top 12）
 
@@ -43,11 +43,11 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 
 | 排名 | 项目 / 权益 | 标签 | 详情 |
 | :---: | :--- | :--- | :--- |
-| 1 | **DeepAI Code：免费桌面端 AI 编程助手（14 款模型不限量 + 每日 250 Theos）** | 旗舰 | [核验详情](https://saibodan.com/deals/deepai-code-free-agent) · [官网](https://deepai.org/chat/ai-code) |
+| 1 | **DeepAI Code：免费桌面端 AI 编程助手（13 款模型不限量 + 每日 250 Theos）** | 旗舰 | [核验详情](https://saibodan.com/deals/deepai-code-free-agent) · [官网](https://deepai.org/chat/ai-code) |
 | 2 | **Today AI：注册领 3 亿 Tokens＋3 个月 Pro，基础版永久免费** | 免费 | [核验详情](https://saibodan.com/deals/today-ai-free-pro) · [官网](https://todayai.cn/) |
 | 3 | **TRAE 新用户注册送 1,000 积分，每月再送 500 积分** | 主流 | [核验详情](https://saibodan.com/deals/trae-cn-new-user-credits) · [官网](https://www.trae.cn/sem/) |
 | 4 | **扣子 Coze 个人免费版每日登录领 60 积分（2026-12-11 起更名 TRAE 轻量版）** | 主流 | [核验详情](https://saibodan.com/deals/coze-free-daily-credits) · [官网](https://docs.coze.cn/guides_20260119_coze_premium_upgraded) |
-| 5 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/) |
+| 5 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration) |
 | 6 | **阿里云秒悟（Meoo）新注册积分与每日登录积分** | 主流 | [核验详情](https://saibodan.com/deals/aliyun-meoo-free-credits) · [官网](https://www.aliyun.com/benefit/scene/meoo) |
 | 7 | **腾讯 WorkBuddy Code（CodeBuddy）体验版：每月 500 积分免费** | 免费 | [核验详情](https://saibodan.com/deals/codebuddy-free-tier) · [官网](http://www.codebuddy.cn/docs/ide/Account/pricing) |
 | 8 | **华为云码道 个人版每日签到领积分（50/100/150）** | 主流 | [核验详情](https://saibodan.com/deals/huawei-codearts-daily-checkin) · [官网](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) |
