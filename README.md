@@ -100,9 +100,11 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 
 - [**ChatGPT 新手指南**](https://docs.saibodan.com/gpt-basics/) — 从怎么打开、怎么注册到装对官方版，第一次接触先看这篇。
 - [**ChatGPT 与 Codex 常见登录、验证和地区报错排查指南**](https://docs.saibodan.com/chatgpt-codex-errors/) — 汇总 ChatGPT 网页版与 Codex CLI 常见的 8 类报错：打不开/地区受限、Cloudflare 人机验证循环、2FA 动态码无效与系统时钟偏差、邮箱验证收不到、设备上限及本地回调卡住排查。
+- [**Google 年付资料设置与续订管理｜黑五案例回顾**](https://docs.saibodan.com/google-black-friday/) — 以往期黑五为例，查看日区资料、绑卡与续订设置。
 - [**Google Antigravity（反重力）完整配置攻略：皮肤汉化、思考翻译与指挥 Codex**](https://docs.saibodan.com/antigravity/) — 个人实测顺手的桌面反重力整套配法：黑曜棱镜皮肤汉化与思考免费翻译、agy-fast 提速省额度、多模式切换，以及用 cospan 后台指挥 Codex 协作。
 - [**Muse 注册攻略**](https://docs.saibodan.com/muse-register/) — 第一次自己注册 Muse 看这篇：网络、邮箱、验证从头捋一遍，附邀请码互助表。
 - [**千问办公免费领会员攻略：优先领 98 元会员（含 2000 积分），另可无条件领 28 元会员（两条都能领）**](https://docs.saibodan.com/qwenwork/) — 两条免费通道都能领，领了无条件 28 元会员也不耽误再领 98 元会员：12 月 31 日前优先走电商店铺通道领价值 98 元个人标准版月会员（含 2000 积分，手机端老用户首装电脑端算新客，老号实测也可领，没店可参考小红书个人店流程先试）；也可直接走无条件通道领价值 28 元个人基础版月会员（无需开店，含 300 积分＋标准模式不限量）。无论走哪条通道，领完都要下载千问办公电脑端登录并发一句话，会员才会真正到账。
+- [**Magpie（喜鹊）网关使用与配置：把各家 AI 订阅与免费接口统一接进所有工具**](https://docs.saibodan.com/magpie/) — 一个 Magpie 网关接入多个平台，附插件安装与故障排查。
 - [**最全谷歌账号使用入口与指南：注册、安全、地区、订阅与官方直达**](https://docs.saibodan.com/google-account/) — 汇总谷歌账号从注册、安全设置、两步验证与新设备保护，到四个地区维度、付款资料、订阅退款、各类解绑、家庭组和常见排查的 39 个官方直达入口与实用说明。
 - [**Google 账号改区与定位修改备忘**](https://docs.saibodan.com/google-region/) — 提示地区不受支持怎么解：没绑过卡的不用设付款信息，按有无绑卡分步排查节点、清理旧中国区资料，附美区免税州地址备查。
 - [**Hark 体验与使用备忘：自带云端代操作的个人 Agent**](https://docs.saibodan.com/hark/) — 最近开放免费体验的个人 Agent，自带云端电脑替你上网操作；实测表现大概在 Opus 5.5 档。满 3 人注册送 Pro，附读者互助排队池。
