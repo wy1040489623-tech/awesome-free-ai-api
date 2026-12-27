@@ -116,6 +116,8 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 - [**讯飞星火 X2.6 体验额度怎么领？从开通到第一次调用**](https://docs.saibodan.com/xfyun-spark-x26/) — 核对 10 亿 Tokens 领取入口、31 天有效期和首次调用的扣费记录，分清体验包到期与推理折扣截止。
 - [**商汤日日新 Token Plan 多工具怎么分配？看懂两类积分和滚动限额**](https://docs.saibodan.com/sensenova-token-plan/) — 给两款工具分别配置密钥，核对通用与 Flash-Lite 专属积分，按 5 小时和 7 天滚动窗口算可用量。
 - [**2026 免费 AI 编程接口、代码助手与全栈开发福利全景指南（免绑卡优先）**](https://docs.saibodan.com/free-ai-coding-api/) — 全景整理 10 家国内直连免费 API、7 家海外免绑卡推理 API、8 家搜索/抓取/沙盒/云额度、15 款免费编程 IDE 与桌面 Agent、Claude Code/Codex/喜鹊配置模板、7 个学生/开发者大包与官方低价 Coding Plan，直连六大排行榜实时分榜。
+- [**Google Cloud（GCP）300 美元新客免费额度领取与绑卡排查指南**](https://docs.saibodan.com/gcp-300-free-credit/) — 手把手梳理 Google Cloud（GCP）新客 300 美元免费试用额度与 20+ 项常驻免费层的领取资格、开通步骤、官方付款方式核查（不支持预付卡）与常见报错排查，以及预算告警延迟与不自动停机提醒。
+- [**OpenRouter + Tavily 免费 API 额度领取与 Claude Code / MCP 接入实操**](https://docs.saibodan.com/openrouter-tavily-free-api/) — 免信用卡拿齐 OpenRouter 免费推理模型（:free）与 Tavily 每月 1,000 Credits 联网搜索额度，覆盖可用端点与 Privacy 偏好检查、429 限速排查、Tavily MCP 接入 Claude Code 及本地网关轮换。
 
 ---
 
