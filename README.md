@@ -99,7 +99,7 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 
 ## 公开技术与排错教程
 
-- [**站内导览与上手顺序：从免费用够到长期省钱方案**](https://docs.saibodan.com/roadmap/) — 不知先用哪个 AI？从「怎么免费用够」、喜鹊聚合无限用、稳定主力订阅到高阶省钱羊毛，一页理清赛博鸡蛋全站上手顺序、4 步成长主线与生态总览。
+- [**站内导览：从免费用到爽，到主力省大钱**](https://docs.saibodan.com/roadmap/) — 三阶收获账本理清上手与省钱顺序：第 1 阶纯免费大厂源多号接入喜鹊几乎无限用国产模型，第 2 阶稳定主力比官网省 50%–70%，第 3 阶学生认证约 ¥33/月与 7/25 天短周期车位用满约 ¥2.2–¥2.8/天。
 - [**ChatGPT 新手指南**](https://docs.saibodan.com/gpt-basics/) — 从怎么打开、怎么注册到装对官方版，第一次接触先看这篇。
 - [**ChatGPT 与 Codex 常见登录、验证和地区报错排查指南**](https://docs.saibodan.com/chatgpt-codex-errors/) — 汇总 ChatGPT 网页版与 Codex CLI 常见的 8 类报错：打不开/地区受限、Cloudflare 人机验证循环、2FA 动态码无效与系统时钟偏差、邮箱验证收不到、设备上限及本地回调卡住排查。
 - [**Google 年付资料设置与续订管理｜黑五案例回顾**](https://docs.saibodan.com/google-black-friday/) — 以往期黑五为例，查看日区资料、绑卡与续订设置。
