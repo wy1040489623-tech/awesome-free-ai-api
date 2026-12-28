@@ -1,11 +1,11 @@
 # Awesome Free AI Deals（每日核验的 AI 免费额度与开发工具榜）
 
-![Verified](https://img.shields.io/badge/verified-2026--12--27-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-210-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
+![Verified](https://img.shields.io/badge/verified-2026--12--28-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-218-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
 
 Daily-verified free AI APIs, coding tools, student packs & zero-upload browser utilities from [saibodan.com](https://saibodan.com/).
 
-> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-27`**
-> 当前在售/可用官方权益：**210 条**（国内 **58** 条 / 海外 **152** 条）
+> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-28`**
+> 当前在售/可用官方权益：**218 条**（国内 **59** 条 / 海外 **159** 条）
 > 完整检索、每日变化记录、历史存档与 RSS 订阅请访问：[**https://saibodan.com**](https://saibodan.com/) ｜ [**排行榜**](https://saibodan.com/rank/) ｜ [RSS](https://saibodan.com/feed.xml) ｜ [llms.txt](https://saibodan.com/llms.txt) ｜ [llms-full.txt](https://saibodan.com/llms-full.txt)
 
 ## 按场景速查（每日自动重算）
@@ -18,10 +18,10 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 - [**AI 编程接口配置一键生成器**](https://saibodan.com/config/) — 8 家常用预设，一键生成 Claude Code / Codex / Cursor / Zed 配置
 - [**离线 2FA 动态验证码工具**](https://saibodan.com/2fa/)（[English](https://saibodan.com/en/2fa/)）— 纯本地 RFC 6238 算码，密钥绝不上传
 
-## 今日重点（2026-12-27）
+## 今日重点（2026-12-28）
 
-- [**豆包工作 教师专属会员：全国教师认证免费领 6 个月（累计价值超 1000 元）**](https://saibodan.com/deals/doubao-work-teacher-6month-membership) — 教师免费领 6 个月会员（价值超 1000 元） · [官方入口](https://www.doubao.com/education)
-- [**Upstage for Startups（Pilot）：获批送 1,000 美元 Solar API credits（90 天有效）**](https://saibodan.com/deals/upstage-startups-1000-credits) — $1,000 Solar credits · [官方入口](https://www.upstage.ai/startups)
+- [**Google Antigravity Apps：AI Pro / Ultra 个人账号最多 10 个免费在线应用托管（免绑卡）**](https://saibodan.com/deals/antigravity-apps-10-free-hosting) — 最多 10 个免费在线应用 · [官方入口](https://antigravity.google/docs/apps/)
+- [**Perplexity 付费订阅用户免费使用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 编码（至 1-31）**](https://saibodan.com/deals/perplexity-free-deepseek-ergo-coding) — 付费订阅免费两款编码模型 · [官方入口](https://www.perplexity.ai/)
 
 ## 免费 API 榜精选（Top 12）
 
@@ -54,7 +54,7 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 | 8 | **腾讯 WorkBuddy Code（CodeBuddy）体验版：每月 500 积分免费** | 免费 | [核验详情](https://saibodan.com/deals/codebuddy-free-tier) · [官网](http://www.codebuddy.cn/docs/ide/Account/pricing) |
 | 9 | **华为云码道 个人版每日签到领积分（50/100/150）** | 主流 | [核验详情](https://saibodan.com/deals/huawei-codearts-daily-checkin) · [官网](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) |
 | 10 | **PhanthyWork 注册送 3,000 积分** | 免费 | [核验详情](https://saibodan.com/deals/phanthy-work) · [官网](https://code.phanthy.com/work/activities) |
-| 11 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://www.aliyun.com/benefit/scene/qoder) |
+| 11 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://qoder.cn/) |
 | 12 | **GitHub Copilot 免费档** | 主流 | [核验详情](https://saibodan.com/deals/github-copilot-free) · [官网](https://github.com/settings/copilot) |
 
 ## 身份专享榜精选（学生 / 教师 / 开发者 / 初创）
