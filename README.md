@@ -1,10 +1,10 @@
 # Awesome Free AI Deals（每日核验的 AI 免费额度与开发工具榜）
 
-![Verified](https://img.shields.io/badge/verified-2026--12--28-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-218-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
+![Verified](https://img.shields.io/badge/verified-2026--12--29-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-218-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
 
 Daily-verified free AI APIs, coding tools, student packs & zero-upload browser utilities from [saibodan.com](https://saibodan.com/).
 
-> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-28`**
+> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-29`**
 > 当前在售/可用官方权益：**218 条**（国内 **59** 条 / 海外 **159** 条）
 > 完整检索、每日变化记录、历史存档与 RSS 订阅请访问：[**https://saibodan.com**](https://saibodan.com/) ｜ [**排行榜**](https://saibodan.com/rank/) ｜ [RSS](https://saibodan.com/feed.xml) ｜ [llms.txt](https://saibodan.com/llms.txt) ｜ [llms-full.txt](https://saibodan.com/llms-full.txt)
 
@@ -18,10 +18,10 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 - [**AI 编程接口配置一键生成器**](https://saibodan.com/config/) — 8 家常用预设，一键生成 Claude Code / Codex / Cursor / Zed 配置
 - [**离线 2FA 动态验证码工具**](https://saibodan.com/2fa/)（[English](https://saibodan.com/en/2fa/)）— 纯本地 RFC 6238 算码，密钥绝不上传
 
-## 今日重点（2026-12-28）
+## 今日重点（2026-12-29）
 
-- [**Google Antigravity Apps：AI Pro / Ultra 个人账号最多 10 个免费在线应用托管（免绑卡）**](https://saibodan.com/deals/antigravity-apps-10-free-hosting) — 最多 10 个免费在线应用 · [官方入口](https://antigravity.google/docs/apps/)
-- [**Perplexity 付费订阅用户免费使用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 编码（至 1-31）**](https://saibodan.com/deals/perplexity-free-deepseek-ergo-coding) — 付费订阅免费两款编码模型 · [官方入口](https://www.perplexity.ai/)
+- [**LibTV 限时活动：SD2.6 / 2.6 Flash 每秒最低 5 分钱与年卡优惠**](https://saibodan.com/deals/libtv-double11-zero-credit) — 2.6 Flash 0.05 元/秒起 · [官方入口](https://libtv.cgref.cn/aibot)
+- [**Claude 节日 2026 用量加息：Pro / Max / Ultra / Team / 按席位 Enterprise 用量按半计入（相当于 2 倍，至 1-3）**](https://saibodan.com/deals/claude-holiday-2026-usage-2x) — 节日期间付费计划用量翻倍 · [官方入口](https://claude.com/pricing)
 
 ## 免费 API 榜精选（Top 12）
 
@@ -49,12 +49,12 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 | 3 | **Today AI：注册领 3 亿 Tokens＋3 个月 Pro，基础版永久免费** | 免费 | [核验详情](https://saibodan.com/deals/today-ai-free-pro) · [官网](https://todayai.cn/) |
 | 4 | **TRAE 新用户注册送 1,000 积分，每月再送 500 积分** | 主流 | [核验详情](https://saibodan.com/deals/trae-cn-new-user-credits) · [官网](https://www.trae.cn/sem/) |
 | 5 | **扣子 Coze 个人免费版每日登录领 60 积分（2026-12-11 起更名 TRAE 轻量版）** | 主流 | [核验详情](https://saibodan.com/deals/coze-free-daily-credits) · [官网](https://docs.coze.cn/guides_20260119_coze_premium_upgraded) |
-| 6 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/) |
+| 6 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/blog/news/M11W2/) |
 | 7 | **阿里云秒悟（Meoo）新注册积分与每日登录积分** | 主流 | [核验详情](https://saibodan.com/deals/aliyun-meoo-free-credits) · [官网](https://www.aliyun.com/benefit/scene/meoo) |
 | 8 | **腾讯 WorkBuddy Code（CodeBuddy）体验版：每月 500 积分免费** | 免费 | [核验详情](https://saibodan.com/deals/codebuddy-free-tier) · [官网](http://www.codebuddy.cn/docs/ide/Account/pricing) |
 | 9 | **华为云码道 个人版每日签到领积分（50/100/150）** | 主流 | [核验详情](https://saibodan.com/deals/huawei-codearts-daily-checkin) · [官网](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) |
 | 10 | **PhanthyWork 注册送 3,000 积分** | 免费 | [核验详情](https://saibodan.com/deals/phanthy-work) · [官网](https://code.phanthy.com/work/activities) |
-| 11 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://qoder.cn/) |
+| 11 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://www.aliyun.com/benefit/scene/qoder) |
 | 12 | **GitHub Copilot 免费档** | 主流 | [核验详情](https://saibodan.com/deals/github-copilot-free) · [官网](https://github.com/settings/copilot) |
 
 ## 身份专享榜精选（学生 / 教师 / 开发者 / 初创）
@@ -100,6 +100,8 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 ## 公开技术与排错教程
 
 - [**站内导览：从免费用到爽，到主力省大钱**](https://docs.saibodan.com/roadmap/) — 三阶收获账本理清上手与省钱顺序：第 1 阶纯免费大厂源多号接入喜鹊几乎无限用国产模型，第 2 阶稳定主力比官网省 50%–70%，第 3 阶学生认证约 ¥29–30/月与 7/25 天短周期车位用满约 ¥2.2–¥2.8/天。
+- [**ChatGPT Business 首月 0 元车队（含 Codex）与 Plus 30 天体验攻略**](https://docs.saibodan.com/gpt-team-trial/) — ChatGPT Business 首月 0 元 1 个标准席位（含 Codex）分步实操攻略：讲清动手前 3 项准备、单入口登录、核对 1 席位与应付金额、付款后重试提示及到期取消续订（区分 3 个月 5 折自充），另附手机端 Plus 30 天体验入口。
+- [**Grok 14 天体验：手机开通与到期取消实操攻略**](https://docs.saibodan.com/grok-14day-trial/) — Grok 14 天体验手机端实操攻略：附公开手机邀请入口、苹果 14 天 0 元与安卓约几块钱分步开通指南，以及 iOS、Google Play 与网页端三路取消续订和解绑卡片说明。
 - [**ChatGPT 新手指南**](https://docs.saibodan.com/gpt-basics/) — 从怎么打开、怎么注册到装对官方版，第一次接触先看这篇。
 - [**ChatGPT 与 Codex 常见登录、验证和地区报错排查指南**](https://docs.saibodan.com/chatgpt-codex-errors/) — 汇总 ChatGPT 网页版与 Codex CLI 常见的 8 类报错：打不开/地区受限、Cloudflare 人机验证循环、2FA 动态码无效与系统时钟偏差、邮箱验证收不到、设备上限及本地回调卡住排查。
 - [**Google 年付资料设置与续订管理｜黑五案例回顾**](https://docs.saibodan.com/google-black-friday/) — 以往期黑五为例，查看日区资料、绑卡与续订设置。
