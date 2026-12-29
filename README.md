@@ -99,7 +99,7 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 
 ## 公开技术与排错教程
 
-- [**站内导览：从免费用到爽，到主力省大钱**](https://docs.saibodan.com/roadmap/) — 三阶收获账本理清上手与省钱顺序：第 1 阶纯免费大厂源多号接入喜鹊几乎无限用国产模型，第 2 阶稳定主力比官网省 50%–70%，第 3 阶学生认证约 ¥29–30/月与 7/25 天短周期车位用满约 ¥2.2–¥2.8/天。
+- [**站内导览：从免费用到爽，到主力省大钱**](https://docs.saibodan.com/roadmap/) — 三阶收获账本理清上手与省钱顺序：第 1 阶纯免费大厂源多号接入喜鹊几乎无限用国产模型，第 2 阶稳定主力比官网省 50%–70%，第 3 阶学生认证优先新加坡约 ¥37–38/月（日区备选 ¥29–30）与 7/25 天短周期车位用满约 ¥2.2–¥2.8/天。
 - [**ChatGPT Business 首月 0 元车队（含 Codex）与 Plus 30 天体验攻略**](https://docs.saibodan.com/gpt-team-trial/) — ChatGPT Business 首月 0 元 1 个标准席位（含 Codex）分步实操攻略：讲清动手前 3 项准备、单入口登录、核对 1 席位与应付金额、付款后重试提示及到期取消续订（区分 3 个月 5 折自充），另附手机端 Plus 30 天体验入口。
 - [**Grok 14 天体验：手机开通与到期取消实操攻略**](https://docs.saibodan.com/grok-14day-trial/) — Grok 14 天体验手机端实操攻略：附公开手机邀请入口、苹果 14 天 0 元与安卓约几块钱分步开通指南，以及 iOS、Google Play 与网页端三路取消续订和解绑卡片说明。
 - [**ChatGPT 新手指南**](https://docs.saibodan.com/gpt-basics/) — 从怎么打开、怎么注册到装对官方版，第一次接触先看这篇。
