@@ -1,11 +1,11 @@
 # Awesome Free AI Deals（每日核验的 AI 免费额度与开发工具榜）
 
-![Verified](https://img.shields.io/badge/verified-2026--12--29-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-218-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
+![Verified](https://img.shields.io/badge/verified-2026--12--30-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-225-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
 
 Daily-verified free AI APIs, coding tools, student packs & zero-upload browser utilities from [saibodan.com](https://saibodan.com/).
 
-> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-29`**
-> 当前在售/可用官方权益：**218 条**（国内 **59** 条 / 海外 **159** 条）
+> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-30`**
+> 当前在售/可用官方权益：**225 条**（国内 **59** 条 / 海外 **166** 条）
 > 完整检索、每日变化记录、历史存档与 RSS 订阅请访问：[**https://saibodan.com**](https://saibodan.com/) ｜ [**排行榜**](https://saibodan.com/rank/) ｜ [RSS](https://saibodan.com/feed.xml) ｜ [llms.txt](https://saibodan.com/llms.txt) ｜ [llms-full.txt](https://saibodan.com/llms-full.txt)
 
 ## 按场景速查（每日自动重算）
@@ -18,10 +18,10 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 - [**AI 编程接口配置一键生成器**](https://saibodan.com/config/) — 8 家常用预设，一键生成 Claude Code / Codex / Cursor / Zed 配置
 - [**离线 2FA 动态验证码工具**](https://saibodan.com/2fa/)（[English](https://saibodan.com/en/2fa/)）— 纯本地 RFC 6238 算码，密钥绝不上传
 
-## 今日重点（2026-12-29）
+## 今日重点（2026-12-30）
 
-- [**LibTV 限时活动：SD2.6 / 2.6 Flash 每秒最低 5 分钱与年卡优惠**](https://saibodan.com/deals/libtv-double11-zero-credit) — 2.6 Flash 0.05 元/秒起 · [官方入口](https://libtv.cgref.cn/aibot)
-- [**Claude 节日 2026 用量加息：Pro / Max / Ultra / Team / 按席位 Enterprise 用量按半计入（相当于 2 倍，至 1-3）**](https://saibodan.com/deals/claude-holiday-2026-usage-2x) — 节日期间付费计划用量翻倍 · [官方入口](https://claude.com/pricing)
+- [**商汤小浣熊 免费版每日 300 积分（¥0 永久）**](https://saibodan.com/deals/sensetime-xiaohuanxiong-free-plan) — 每日300积分 · [官方入口](https://xiaohuanxiong.com/pricing)
+- [**Acestes Cloud：Pro 套餐 7 天免费试用（每月 $50 AI 额度 + 2 核 4G 云电脑）**](https://saibodan.com/deals/acestes-cloud-7day-trial) — Acestes Cloud Pro 7 天免费试用（含 $50/月 AI 额度与 2 核 4G 云电脑） · [官方入口](https://tryacestes.com/zh/pricing)
 
 ## 免费 API 榜精选（Top 12）
 
@@ -48,12 +48,12 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 | 2 | **Today AI：注册领 3 亿 Tokens＋3 个月 Pro，基础版永久免费** | 免费 | [核验详情](https://saibodan.com/deals/today-ai-free-pro) · [官网](https://todayai.cn/) |
 | 3 | **TRAE 新用户注册送 1,000 积分，每月再送 500 积分** | 主流 | [核验详情](https://saibodan.com/deals/trae-cn-new-user-credits) · [官网](https://www.trae.cn/sem/) |
 | 4 | **扣子 Coze 个人免费版每日登录领 60 积分（2026-12-11 起更名 TRAE 轻量版）** | 主流 | [核验详情](https://saibodan.com/deals/coze-free-daily-credits) · [官网](https://docs.coze.cn/guides_20260119_coze_premium_upgraded) |
-| 5 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/blog/news/M11W2/) |
+| 5 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/) |
 | 6 | **阿里云秒悟（Meoo）新注册积分与每日登录积分** | 主流 | [核验详情](https://saibodan.com/deals/aliyun-meoo-free-credits) · [官网](https://www.aliyun.com/benefit/scene/meoo) |
 | 7 | **腾讯 WorkBuddy Code（CodeBuddy）体验版：每月 500 积分免费** | 免费 | [核验详情](https://saibodan.com/deals/codebuddy-free-tier) · [官网](http://www.codebuddy.cn/docs/ide/Account/pricing) |
 | 8 | **华为云码道 个人版每日签到领积分（50/100/150）** | 主流 | [核验详情](https://saibodan.com/deals/huawei-codearts-daily-checkin) · [官网](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) |
 | 9 | **PhanthyWork 注册送 3,000 积分** | 免费 | [核验详情](https://saibodan.com/deals/phanthy-work) · [官网](https://code.phanthy.com/work/activities) |
-| 10 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://www.aliyun.com/benefit/scene/qoder) |
+| 10 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://qoder.cn/) |
 | 11 | **GitHub Copilot 免费档** | 主流 | [核验详情](https://saibodan.com/deals/github-copilot-free) · [官网](https://github.com/settings/copilot) |
 | 12 | **阿里云 千问办公 新注册积分与每日登录积分** | 免费 | [核验详情](https://saibodan.com/deals/aliyun-qwenwork-free-credits) · [官网](https://www.aliyun.com/benefit) |
 
@@ -70,7 +70,7 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 | 7 | **Base44 for Startups 创始人免费年度许可（Pro / Builder 二选一）** | 需创业者资格 | [核验详情](https://saibodan.com/deals/base44-startups-free-license) · [官网](https://base44.com/solutions/startups) |
 | 8 | **Devin for Startups：获批送 1.5 万美元额度，充值再 1:1 配捐最高 5 万美元** | 需创业者资格 | [核验详情](https://saibodan.com/deals/devin-startups-65k-credits) · [官网](https://devin.ai/startups) |
 | 9 | **Zoom AI Launchpad：AI 初创最高领 15 万美元 Zoom AI Services 额度** | 需海外支付 | [核验详情](https://saibodan.com/deals/zoom-ai-launchpad-startup-credits) · [官网](https://zoom.ai/ai-launchpad) |
-| 10 | **豆包工作 教师专属会员：全国教师认证免费领 6 个月** | 需中国实名 | [核验详情](https://saibodan.com/deals/doubao-work-teacher-6month-membership) · [官网](https://www.doubao.com/education) |
+| 10 | **Anthropic Claude Team plan for scientists：科研课题组 Standard 席位免费（Premium 15 美元/月，12 个月促销价）** | 需海外支付 | [核验详情](https://saibodan.com/deals/claude-team-scientists-free-12mo) · [官网](https://claude.com/programs/team-plan-for-scientists) |
 
 ## 多媒体生成榜精选（生图 / 视频 / 语音）
 
