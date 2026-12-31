@@ -109,7 +109,7 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 - [**Magpie（喜鹊）网关使用与配置：把各家 AI 订阅与免费接口统一接进所有工具**](https://docs.saibodan.com/magpie/) — 一个 Magpie 网关接入多个平台，附插件安装与故障排查。
 - [**最全谷歌账号使用入口与指南：注册、安全、地区、订阅与官方直达**](https://docs.saibodan.com/google-account/) — 汇总谷歌账号从注册、安全设置、两步验证与新设备保护，到四个地区维度、付款资料、订阅退款、各类解绑、家庭组和常见排查的 39 个官方直达入口与实用说明。
 - [**Google 账号改区与定位修改备忘**](https://docs.saibodan.com/google-region/) — 提示地区不受支持怎么解：没绑过卡的不用设付款信息，按有无绑卡分步排查节点、清理旧中国区资料，附美区免税州地址备查。
-- [**Hark 体验与使用备忘：自带云端代操作的个人 Agent**](https://docs.saibodan.com/hark/) — 最近开放免费体验的个人 Agent，自带云端电脑替你上网操作；实测表现大概在 Opus 5.5 档。满 3 人注册送 Pro，附读者互助排队池。
+- [**Hark 体验与使用备忘：自带云端代操作的个人 Agent**](https://docs.saibodan.com/hark/) — 最近开放免费体验的个人 Agent，自带云端电脑替你上网操作；实测表现大概在 Opus 5.8 档。满 3 人注册送 Pro，附读者互助排队池。
 - [**Today：注册送 3 亿 Tokens＋3 个月 Pro**](https://docs.saibodan.com/today/) — 国内站新用户注册领 3 亿 Tokens、送 3 个月 Pro，基础版永久免费；它是什么、能做什么、怎么领都在这页。
 - [**蚂蚁数科 DTMaaS：免费 2,000 Credits 领取、API Key 配置与互助指南**](https://docs.saibodan.com/antdigital/) — 蚂蚁数科大模型平台免费 2,000 Credits 领取、24 小时内补录推荐码、Token Plan for Agent API Key 建法，以及 OpenAI / Claude Code 兼容配置与每日重置互助池。
 - [**武汉白鹿（BaiLu）：模型能力、API 配置与多模态玩法攻略**](https://docs.saibodan.com/bailu/) — 武汉白鹿自研大模型开放平台：目前无充值入口、互相邀请每天领额度，含 bailu-2.8（对标 Opus 5）/ bailu-2.9-preview（对标 Fable 5.1）与生图生视频音乐克隆全套能力，附 Z Code 接入教学与互助池；官方实测邀请注册得 1,000 Credits + 1,000 万 API Tokens，仅限国内邮箱白名单。
