@@ -1,11 +1,11 @@
 # Awesome Free AI Deals（每日核验的 AI 免费额度与开发工具榜）
 
-![Verified](https://img.shields.io/badge/verified-2026--12--31-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-234-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
+![Verified](https://img.shields.io/badge/verified-2027--01--01-1F4D2E) ![Active Deals](https://img.shields.io/badge/active%20deals-226-165B63) ![No Card Priority](https://img.shields.io/badge/no%20card-priority-B3441F) ![License](https://img.shields.io/badge/license-MIT-5B5346)
 
 Daily-verified free AI APIs, coding tools, student packs & zero-upload browser utilities from [saibodan.com](https://saibodan.com/).
 
-> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2026-12-31`**
-> 当前在售/可用官方权益：**234 条**（国内 **60** 条 / 海外 **174** 条）
+> 自动汇总自 [**赛博鸡蛋（saibodan.com）**](https://saibodan.com/) · 最近核验日期：**`2027-01-01`**
+> 当前在售/可用官方权益：**226 条**（国内 **57** 条 / 海外 **169** 条）
 > 完整检索、每日变化记录、历史存档与 RSS 订阅请访问：[**https://saibodan.com**](https://saibodan.com/) ｜ [**排行榜**](https://saibodan.com/rank/) ｜ [RSS](https://saibodan.com/feed.xml) ｜ [llms.txt](https://saibodan.com/llms.txt) ｜ [llms-full.txt](https://saibodan.com/llms-full.txt)
 
 ## 按场景速查（每日自动重算）
@@ -18,9 +18,9 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 - [**AI 编程接口配置一键生成器**](https://saibodan.com/config/) — 8 家常用预设，一键生成 Claude Code / Codex / Cursor / Zed 配置
 - [**离线 2FA 动态验证码工具**](https://saibodan.com/2fa/)（[English](https://saibodan.com/en/2fa/)）— 纯本地 RFC 6238 算码，密钥绝不上传
 
-## 今日重点（2026-12-31）
+## 今日重点（2027-01-01）
 
-- [**七牛云 Conatus Free：每日 1 亿 Token 免费模型（10-24 至 2027-01-31）**](https://saibodan.com/deals/qiniu-conatus-free) — 七牛云 Conatus 融合模型活动结束时间由 2026-12-31 23:59 延长到 2027-01-31 23:59（北京时间）：完成实名认证的用户每日仍免费 1 亿 Token，任意一笔大于 100 元且到账的充值后升至每日 10 亿；模型 1M 上下文、128K 最大输出。 · [官方入口](https://www.qiniu.com/ai/free-models/conatus-2026)
+- [**ChatGPT Plus / Business Standard 假日限免 Skydive（每周 60 分钟）**](https://saibodan.com/deals/openai-skydive-holiday-trial) — 每周 60 分钟 Skydive 免费（至 1 月 2 日） · [官方入口](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)
 
 ## 免费 API 榜精选（Top 12）
 
@@ -29,15 +29,15 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 | 1 | **商汤日日新 Token Plan 公测期免费（最多 20 个 API Key）** | 免费·旗舰 | [核验详情](https://saibodan.com/deals/sensetime-sensenova-token-plan-free-beta) · [官网](https://www.sensenova.cn/token-plan) |
 | 2 | **Google Cloud 新客户 $300 免费额度（试用 AI API 与 20+ 产品）** | 免费·主流 | [核验详情](https://saibodan.com/deals/gcp-300-free-credit-new-customers) · [官网](https://cloud.google.com/free) |
 | 3 | **Tavily AI Researcher 免费计划每月 1,000 API Credits** | 免费·主流 | [核验详情](https://saibodan.com/deals/tavily-researcher-free) · [官网](https://app.tavily.com/) |
-| 4 | **WorkBuddy 上线 Hy4 Flash：免费试用，每日免费额度** | 免费·主流 | [核验详情](https://saibodan.com/deals/workbuddy-hy4-free-trial) · [官网](https://x.com/WorkBuddy_AI) |
-| 5 | **BosAgent 体验版长期免费：首次设备配对赠 500 积分，每日签到再领 20 积分起** | 免费 | [核验详情](https://saibodan.com/deals/bosagent-trial-free-credits) · [官网](https://bosagent.cn/pricing) |
-| 6 | **Deepgram Free 档 $200 免费额度，用完后按量付费** | 免费·主流 | [核验详情](https://saibodan.com/deals/deepgram-200-free-credit) · [官网](https://deepgram.com/pricing) |
-| 7 | **Docker Cloud Sandboxes：sbx flex 免费起步送 $50 算力额度（$0.07/vCPU-小时），sbx+ $20/月含 $250 额度至 2027-01** | 免费·主流 | [核验详情](https://saibodan.com/deals/docker-cloud-sandbox-250-credit) · [官网](https://www.docker.com/pricing/) |
-| 8 | **AWS 新账号 Free 计划：最高 $200 credits，6 个月** | 免费·主流 | [核验详情](https://saibodan.com/deals/aws-free-plan-200-credits) · [官网](https://aws.amazon.com/free/) |
-| 9 | **微信小程序成长计划 AI 资源包** | 免费·主流 | [核验详情](https://saibodan.com/deals/cloudbase-miniapp-ai-plan) · [官网](https://tcb.cloud.tencent.com/) |
-| 10 | **Gonka Broker 每月免费 100 万 Tokens（免绑卡，按月重置）** | 额度·主流 | [核验详情](https://saibodan.com/deals/gonka-broker-monthly-free-1m-tokens) · [官网](https://gonkabroker.com/free-llm-api) |
-| 11 | **超算互联网 SCNet：新用户免费 1000 万 Tokens 及首单模型包** | 免费·主流 | [核验详情](https://saibodan.com/deals/scnet-maas-new-user-token-offer) · [官网](https://www.scnet.cn/home/subject/maas/index.html) |
-| 12 | **移动云 MoMA 未领过的新老用户 2500 万 Tokens 免费试用（确认后 30 天）** | 免费·主流 | [核验详情](https://saibodan.com/deals/yidong-moma-25m-free-tokens) · [官网](https://ecloud.10086.cn/op-help-center/doc/article/92837) |
+| 4 | **BosAgent 体验版、无需订阅：首次设备配对赠 500 积分，每日签到再领 20 积分起** | 免费 | [核验详情](https://saibodan.com/deals/bosagent-trial-free-credits) · [官网](https://bosagent.cn/pricing) |
+| 5 | **Deepgram Free 档 $200 免费额度，用完后按量付费** | 免费·主流 | [核验详情](https://saibodan.com/deals/deepgram-200-free-credit) · [官网](https://deepgram.com/pricing) |
+| 6 | **Docker Cloud Sandboxes：sbx flex 免费起步送 $50 算力额度（$0.07/vCPU-小时），sbx+ $20/月含 $250 额度至 2027-01** | 免费·主流 | [核验详情](https://saibodan.com/deals/docker-cloud-sandbox-250-credit) · [官网](https://www.docker.com/pricing/) |
+| 7 | **AWS 新账号 Free 计划：最高 $200 credits，6 个月** | 免费·主流 | [核验详情](https://saibodan.com/deals/aws-free-plan-200-credits) · [官网](https://aws.amazon.com/free/) |
+| 8 | **微信小程序成长计划 AI 资源包** | 免费·主流 | [核验详情](https://saibodan.com/deals/cloudbase-miniapp-ai-plan) · [官网](https://tcb.cloud.tencent.com/) |
+| 9 | **Gonka Broker 每月免费 100 万 Tokens（免绑卡，按月重置）** | 额度·主流 | [核验详情](https://saibodan.com/deals/gonka-broker-monthly-free-1m-tokens) · [官网](https://gonkabroker.com/free-llm-api) |
+| 10 | **超算互联网 SCNet：新用户免费 1000 万 Tokens 及首单模型包** | 免费·主流 | [核验详情](https://saibodan.com/deals/scnet-maas-new-user-token-offer) · [官网](https://www.scnet.cn/home/subject/maas/index.html) |
+| 11 | **Cerebras 一次性 $5 体验额度（30 天）** | 免费·主流 | [核验详情](https://saibodan.com/deals/cerebras-5usd-credit) · [官网](https://cloud.cerebras.ai/) |
+| 12 | **OpenRouter 免费模型与免费档限速** | 免费·主流 | [核验详情](https://saibodan.com/deals/openrouter-free) · [官网](https://openrouter.ai/models?max_price=0) |
 
 ## 工具客户端榜精选（Top 12）
 
@@ -47,12 +47,12 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 | 2 | **Today AI：注册领 3 亿 Tokens＋3 个月 Pro，基础版永久免费** | 免费 | [核验详情](https://saibodan.com/deals/today-ai-free-pro) · [官网](https://todayai.cn/) |
 | 3 | **TRAE 新用户注册送 1,000 积分，每月再送 500 积分** | 主流 | [核验详情](https://saibodan.com/deals/trae-cn-new-user-credits) · [官网](https://www.trae.cn/sem/) |
 | 4 | **扣子 Coze 个人免费版每日登录领 60 积分（2026-12-11 起更名 TRAE 轻量版）** | 主流 | [核验详情](https://saibodan.com/deals/coze-free-daily-credits) · [官网](https://docs.coze.cn/guides_20260119_coze_premium_upgraded) |
-| 5 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/) |
+| 5 | **智谱 AutoClaw 新用户注册领 2 亿 Tokens** | 主流 | [核验详情](https://saibodan.com/deals/zhipu-autoclaw) · [官网](https://autoclaw.zhipuai.cn/blog/news/autoclaw-2-2-0-upgrade-data-migration) |
 | 6 | **阿里云秒悟（Meoo）新注册积分与每日登录积分** | 主流 | [核验详情](https://saibodan.com/deals/aliyun-meoo-free-credits) · [官网](https://www.aliyun.com/benefit/scene/meoo) |
 | 7 | **腾讯 WorkBuddy Code（CodeBuddy）体验版：每月 500 积分免费** | 免费 | [核验详情](https://saibodan.com/deals/codebuddy-free-tier) · [官网](http://www.codebuddy.cn/docs/ide/Account/pricing) |
 | 8 | **华为云码道 个人版每日签到领积分（50/100/150）** | 主流 | [核验详情](https://saibodan.com/deals/huawei-codearts-daily-checkin) · [官网](https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html) |
 | 9 | **PhanthyWork 注册送 3,000 积分** | 免费 | [核验详情](https://saibodan.com/deals/phanthy-work) · [官网](https://code.phanthy.com/work/activities) |
-| 10 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://www.aliyun.com/benefit/scene/qoder) |
+| 10 | **Qoder：新用户 2 周体验 + 每天领 100 Credits（限试用/付费订阅/会员卡）** | 旗舰 | [核验详情](https://saibodan.com/deals/qoder) · [官网](https://qoder.cn/) |
 | 11 | **GitHub Copilot 免费档** | 主流 | [核验详情](https://saibodan.com/deals/github-copilot-free) · [官网](https://github.com/settings/copilot) |
 | 12 | **阿里云 千问办公 新注册积分与每日登录积分** | 免费 | [核验详情](https://saibodan.com/deals/aliyun-qwenwork-free-credits) · [官网](https://www.aliyun.com/benefit) |
 
@@ -76,8 +76,8 @@ Daily-verified free AI APIs, coding tools, student packs & zero-upload browser u
 | 排名 | 项目 / 权益 | 标签 | 详情 |
 | :---: | :--- | :--- | :--- |
 | 1 | **微信小程序成长计划 AI 资源包** | 生图 | [核验详情](https://saibodan.com/deals/cloudbase-miniapp-ai-plan) · [官网](https://tcb.cloud.tencent.com/) |
-| 2 | **OpenRouter：HeyGen Voice Turbo 免费开放** | 生音频 | [核验详情](https://saibodan.com/deals/openrouter-heygen-voice-turbo-free) · [官网](https://openrouter.ai/heygen/heygen-voice-1-turbo:free) |
-| 3 | **Agnes AI 免费 API 访问（全模态模型，公平使用配额）** | 图·影·音 | [核验详情](https://saibodan.com/deals/agnes-free-api-access) · [官网](https://platform.agnes-ai.cn) |
+| 2 | **Agnes AI 免费 API 访问（天使用户体验价，免费开放）** | 图·影·音 | [核验详情](https://saibodan.com/deals/agnes-free-api-access) · [官网](https://platform.agnes-ai.cn) |
+| 3 | **OpenRouter：HeyGen Voice Turbo 免费开放** | 生音频 | [核验详情](https://saibodan.com/deals/openrouter-heygen-voice-turbo-free) · [官网](https://openrouter.ai/heygen/heygen-voice-1-turbo:free) |
 | 4 | **Orshot Free Plan 每月 100 免费多媒体渲染 Credits** | 图·影·音 | [核验详情](https://saibodan.com/deals/orshot-free-plan) · [官网](https://orshot.com/pricing) |
 | 5 | **Comfy Cloud 免费层 5 次真实 GPU 运行** | 生图 | [核验详情](https://saibodan.com/deals/comfy-cloud-free-runs) · [官网](https://cloud.comfy.org/) |
 | 6 | **Powtoon 新免费账号7天Pro试用及AI积分** | 图·影·音 | [核验详情](https://saibodan.com/deals/powtoon-new-account-gift) · [官网](https://www.powtoon.com/) |
